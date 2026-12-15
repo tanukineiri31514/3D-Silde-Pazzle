@@ -7,7 +7,7 @@
 
 ## プレイはこちら
 
-[SLIDE / 3D をプレイ](https://tanukineiri31514.github.io/Game_Test/game/slide3d/)
+[SLIDE / 3D をプレイ](https://tanukineiri31514.github.io/3D-Silde-Pazzle/)
 
 ## ルール
 
